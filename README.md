@@ -1,8 +1,8 @@
 # Summer 2027 Internship Tracker · 2027 暑期美国实习追踪
 
-**210 家美国科技公司 · Summer 2027 SWE/ML/AI 实习 · 逐公司一手核实 · 可直接点击申请**
+**330 家美国科技公司 · Summer 2027 SWE/ML/AI 实习 · 逐公司一手核实 · 可直接点击申请**
 
-A verified, one-click-applicable tracker of **Summer 2027 tech internships at 210 US companies** — every row checked against the company's own ATS job board (not crowdsourced copy-paste), with status, direction tags, timelines, deadlines, and F-1/visa notes.
+A verified, one-click-applicable tracker of **Summer 2027 tech internships at 330 US companies** — every row checked against the company's own ATS job board (not crowdsourced copy-paste), with status, direction tags, role titles, timelines, and deadlines.
 
 ## 使用 · How to use
 
@@ -12,11 +12,11 @@ A verified, one-click-applicable tracker of **Summer 2027 tech internships at 21
 4. 「📈 量化系统」默认隐藏(该赛道多数读者用不上);需要时点工具栏开关或筛选按钮展开
 5. 量化板块(12 家)默认隐藏——工具栏「📈 量化系统」或「🙈」开关可见
 
-Open `tracker.html` in any browser. Everything runs locally: filters, search, and a personal progress column persisted in localStorage (export/import included).
+Open `tracker.html` in any browser. Everything runs locally: filters and search run entirely in your browser, and filter preferences are remembered locally.
 
 ## 方法论 · Methodology
 
-- 数据核至于 **2026-12-07**,由**三十八轮共 93 路并行 AI 调研**(Claude Code 多 agent 编排)逐公司核实
+- 数据核至于 **2026-12-12**,由多轮并行 AI 调研(Claude Code 多 agent 编排)逐公司核实
 - 每家公司直接查询其 ATS 看板 API(Greenhouse `boards-api` / Ashby `posting-api` / Lever / Workday CXS)或官方 careers 页面;JS 重的门户用多源搜索快照佐证并注明
 - **日期纪律**:上一周期(Summer 2026)的过期岗位一律不计为在招;只有 2027 年份标注或常设滚动岗计为开放
 - 每条状态结论附证据 URL;薪酬来自岗位页或聚合站(levels.fyi 等,已标注二手)
@@ -31,7 +31,7 @@ This is a periodic snapshot (weekly during the Aug–Oct peak). Open an Issue to
 ## 免责 · Disclaimer
 
 - 非官方项目,与所列公司无关;数据仅为公开岗位聚合
-- 签证/sponsorship 信息以各岗位申请页实时条款为准(表中 F-1 标注仅供参考)
+- 签证/sponsorship 信息以各岗位申请页实时条款为准(表中 🔴 标记=岗位条款对需要 CPT/OPT 的学生不适用,仅供参考)
 - 不构成任何建议;相关薪酬为岗位页披露或二手估算
 
 ## License
